@@ -26,7 +26,7 @@
 
 Most automation programs fail because the process was never qualified, not because the technology fell short. The **Universal Process Qualification Framework (UPQF)** determines whether a process is ready for automation *before* any tool, platform or AI agent is selected. It applies 45 qualifying factors across eight gates, and each process resolves to one of six outcomes, from *Quick Win Automation* to *Not Recommended for Automation*.
 
-Only a qualified process moves into **Process Decomposition to Atomic Task™**: process mapping, requirements, business rules, exception rules, automation design and atomic tasks.
+Only a qualified process moves into **[Process Decomposition to Atomic Task™](https://github.com/DamilolaMObembe/process-decomposition-to-atomic-tasks)**: process mapping, requirements, business rules, exception rules, automation design and atomic tasks.
 
 The free **[Automation Opportunity Scorecard](https://damilolamobembe.notion.site/42aa76efa8758131ace9e7b765ab2a7f)** applies five of the eight gates, then scores effort and value, places the process in a quadrant and estimates payback.
 
@@ -165,9 +165,10 @@ Every automation decision can be measured. Weighted scores rank which processes 
 | 📘 | **Practitioner Guide** (12-page PDF) | Every gate, weight and calculation in the scorecard explained, with the full worked example | [Download](https://damilolamobembe.notion.site/42aa76efa8758131ace9e7b765ab2a7f) |
 | 🧭 | **Flagship Guide: Process Automation Implementation** (PDF) | Six layers from process mapping to atomic tasks, with a traceability matrix for a healthcare claims process | [Download](https://damilolamobembe.notion.site/42aa76efa8758131ace9e7b765ab2a7f) |
 | ▶️ | **YouTube** | Short lessons for AI and RPA business analysts | [Watch](https://www.youtube.com/@DamilolaMObembe) |
+| ⚛️ | **Process Decomposition to Atomic Task™** (repository) | The method on GitHub: the Version 1 and Version 2 ladders, the atomicity test, the six layers, execution methods and a worked "Validate Member" example | [Repository](https://github.com/DamilolaMObembe/process-decomposition-to-atomic-tasks) |
 | ✍️ | **Substack** | Practical lessons for business analysts moving into AI automation | [Subscribe](https://damilolamobembe.substack.com/about) |
 
-**Coming to GitHub:** the UPQF qualification framework, Process Decomposition to Atomic Task™ with worked examples, the Beacon360 Claims Intake Architecture (synthetic data only) and the EvolvIQ AI Business Analyst Curriculum.
+**Coming to GitHub:** the UPQF qualification framework, the Beacon360 Claims Intake Architecture (synthetic data only) and the EvolvIQ AI Business Analyst Curriculum.
 
 ---
 
