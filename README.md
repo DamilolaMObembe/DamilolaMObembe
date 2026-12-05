@@ -126,7 +126,7 @@ A structured curriculum for **automation business analysts**. It covers **automa
 ### ⚖️ Founder & Litigation Technology Consultant · Nuance Legal
 *eDiscovery · ESI quality control · Metadata literacy*
 
-- Author of **Verify Before Review™**, a **free 18-week eDiscovery curriculum** for litigation solo practitioners, small and mid-size firms, and paralegals. [Get it free](https://damilolamobembe.notion.site/42da76efa875819391dbef97d17dc3bd).
+- Author of **Verify Before Review™**, a **free 18-week eDiscovery curriculum** for litigation solo practitioners, small and mid-size firms, and paralegals.
 
 ---
 
