@@ -11,6 +11,7 @@
   <a href="https://www.youtube.com/@DamilolaMObembe"><img src="assets/badge-youtube.svg" height="30" alt="YouTube"></a>
   <a href="https://damilolamobembe.substack.com/about"><img src="assets/badge-substack.svg" height="30" alt="Substack"></a>
   <a href="https://damilolamobembe.notion.site/42aa76efa8758131ace9e7b765ab2a7f"><img src="assets/badge-notion.svg" height="30" alt="Free tools on Notion"></a>
+  <a href="https://damilolamobembe.github.io"><img src="assets/badge-website.svg" height="30" alt="Website: damilolamobembe.github.io"></a>
   <a href="mailto:contact@damilolamobembe.com"><img src="assets/badge-email.svg" height="30" alt="Email"></a>
 </p>
 
@@ -167,6 +168,7 @@ Every automation decision can be measured. Weighted scores rank which processes 
 | ▶️ | **YouTube** | Short lessons for AI and RPA business analysts | [Watch](https://www.youtube.com/@DamilolaMObembe) |
 | ⚛️ | **Process Decomposition to Atomic Task™** (repository) | The method on GitHub: the Version 1 and Version 2 ladders, the atomicity test, the six layers, execution methods and a worked "Validate Member" example | [Repository](https://github.com/DamilolaMObembe/process-decomposition-to-atomic-tasks) |
 | ✍️ | **Substack** | Practical lessons for business analysts moving into AI automation | [Subscribe](https://damilolamobembe.substack.com/about) |
+| 🌐 | **My website** | Who I am, the method, the EvolvIQ™ Process Automation Qualification Framework and a sample report | [Visit](https://damilolamobembe.github.io) |
 
 **Coming to GitHub:** the UPQF qualification framework, the Beacon360 Claims Intake Architecture (synthetic data only) and the EvolvIQ AI Business Analyst Curriculum.
 
@@ -195,6 +197,7 @@ Begin with the process, not the tool. Is it qualified for automation? What are i
   <a href="https://www.youtube.com/@DamilolaMObembe"><img src="assets/badge-youtube.svg" height="30" alt="YouTube"></a>
   <a href="https://damilolamobembe.substack.com/about"><img src="assets/badge-substack.svg" height="30" alt="Substack"></a>
   <a href="https://damilolamobembe.notion.site/42aa76efa8758131ace9e7b765ab2a7f"><img src="assets/badge-notion.svg" height="30" alt="Free tools on Notion"></a>
+  <a href="https://damilolamobembe.github.io"><img src="assets/badge-website.svg" height="30" alt="Website: damilolamobembe.github.io"></a>
   <a href="mailto:contact@damilolamobembe.com"><img src="assets/badge-email.svg" height="30" alt="Email"></a>
 </p>
 
